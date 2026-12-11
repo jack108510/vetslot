@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.expo/
+mobile/ios/
+mobile/android/
+mobile/.claude/
+mobile/.vscode/
+supabase/.temp/
+_site/
+*.ipa
+*.p12
+*.mobileprovision

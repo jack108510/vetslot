@@ -1,0 +1,8 @@
+[functions.square-booking]
+verify_jwt = false
+
+[functions.cancel-slot-refund]
+verify_jwt = true
+
+[functions.mobile-checkout]
+verify_jwt = false
