@@ -21,7 +21,7 @@ jobs:
       - name: Stage public website files
         run: |
           mkdir -p _site
-          cp index.html browse.html reserve.html confirmed.html clinic.html analytics.html data.js supabase-config.js CNAME og-image.png og-image.svg _site/
+          cp index.html browse.html reserve.html confirmed.html clinic.html analytics.html privacy.html support.html data.js supabase-config.js CNAME og-image.png og-image.svg _site/
           cp -R assets _site/assets
       - uses: actions/upload-pages-artifact@v3
         with:
